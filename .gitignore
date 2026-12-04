@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/*.json
+reports/*.csv
+reports/*.html
+baseline/baseline.json
+history/*.csv
