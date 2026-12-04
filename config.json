@@ -1,0 +1,13 @@
+{
+    "authorized": true,
+    "targets": ["127.0.0.1"],
+    "ports": "1-1024",
+    "service_detection": true,
+    "high_risk_ports": {
+        "21": "FTP",
+        "23": "Telnet",
+        "445": "SMB",
+        "3389": "RDP",
+        "5900": "VNC"
+    }
+}
