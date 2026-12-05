@@ -20,12 +20,6 @@ A Telnet port (23) was opened deliberately, and the tool flagged it:
 
 ![Console output showing a new open Telnet port flagged as high risk](docs/screenshots/run_high_risk.png)
 
-The matching HTML report shows the high risk row in red:
-
-![HTML report with the high risk row highlighted](docs/screenshots/html_report.png)
-
-Further screenshots (unit tests, the first run, a run with no changes, a closed port, and the CSV report) are in [docs/screenshots](docs/screenshots).
-
 ## How it works
 
 ```mermaid
