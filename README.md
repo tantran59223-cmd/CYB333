@@ -14,12 +14,6 @@ Each run produces:
 - a CSV report and an HTML report in `reports/`
 - new lines in a running history log, `history/change_log.csv`
 
-## Demo
-
-A Telnet port (23) was opened deliberately, and the tool flagged it:
-
-![Console output showing a new open Telnet port flagged as high risk](docs/screenshots/run_high_risk.png)
-
 ## How it works
 
 ```mermaid
